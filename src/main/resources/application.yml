@@ -3,7 +3,13 @@ spring:
     url: jdbc:postgresql://localhost:5432/Investigation
     username: postgres
     password: password12
+
   jpa:
     hibernate:
       ddl-auto: update
-    show-sql: true
+
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:8081/realms/LunaLunera

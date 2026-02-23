@@ -7,9 +7,3 @@ spring:
   jpa:
     hibernate:
       ddl-auto: update
-
-  security:
-    oauth2:
-      resourceserver:
-        jwt:
-          issuer-uri: http://keycloak:8081/realms/LunaLunera
